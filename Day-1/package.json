@@ -1,0 +1,9 @@
+{
+  "name": "day-1",
+  "version": "1.0.0",
+  "description": "Step 0 hello-world: one raw fetch call to the OpenRouter API",
+  "type": "module",
+  "scripts": {
+    "start": "node --env-file=.env hello.js"
+  }
+}

@@ -1,0 +1,9 @@
+# Keep the working-memory file local, not in git
+/CLAUDE.md
+
+# Secrets & deps
+.env
+node_modules/
+
+# OS junk
+.DS_Store
